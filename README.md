@@ -1110,3 +1110,5 @@ A list of Unblocked Websites for Games and Apps
 🟠https://yummyfood-tk.vercel.app/play.html
 
 🟠https://twagner-25-onrender.onrender.com/play.html
+
+🟢https://nexus-unblocked.lol/
